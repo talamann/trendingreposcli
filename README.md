@@ -1,5 +1,5 @@
 # GithubTrendingCli
-Project Url: [https://github.com/talamann/trendingreposcli](https://roadmap.sh/projects/github-trending-cli)
+Project Url: https://roadmap.sh/projects/github-trending-cli
 A small CLI that fetches trending GitHub repositories and displays them in a readable format.
 
 ## Prerequisites
